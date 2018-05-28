@@ -8,4 +8,11 @@ Ruby is a language and it will have gems in other words the plugins like Rails, 
 
 RubyonRails can be installed on windows, unix, linux. Most preferebly, the combination is RubyOnRails with Unix but it is more trend now these days for developers with the combination of windows and RubyOnRails.
 
-Contd....
+Installation Ruby on Rails - done.
+Created project - blog - done.
+Routing the web pages and site - done.
+Creating a View - 
+CRUD Operation  - 
+Model - 
+Controller - 
+
